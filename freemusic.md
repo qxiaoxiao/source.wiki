@@ -1,4 +1,10 @@
-http://maoudamashii.jokersounds.com/http://pocket-se.info/
+https://archive.org
+
+https://commons.wikimedia.org/wiki/Main_Page
+
+http://maoudamashii.jokersounds.com/
+
+http://pocket-se.info/
 
 http://amachamusic.chagasi.com/index.html
 
